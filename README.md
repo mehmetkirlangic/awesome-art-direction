@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### November 2026
+- [Diextingtion draws fluorescent dinosaurs on compostable packaging](https://designcompass.org/en/2026/11/27/de-extinction-dinosaur-packaging/) - A packaging identity that pairs glowing prehistoric illustrations with planet-friendly, compostable materials.
+- [Google Labs introduces Stitch Loop](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/) - Stitch gains a long-running agent that watches shipped products and proposes fixes as pull requests.
+- [Fresh Fonts relaunches as a type foundry](https://freshfonts.io/typefaces) - The type discovery newsletter turns foundry, debuting four families including FRSH Monza Sans and FRSH Taper Grotesk.
 - [Naver Membership drops the "Plus" and unifies its logos in green](https://designcompass.org/en/2026/11/24/naver-membership-logo-redesign/) - The Korean platform simplifies its membership naming and brings several programs under one green mark.
 - [CreateX, a grid-based logo drawing tool](https://designcompass.org/en/2026/11/27/createx-grid-logo-editor/) - A browser tool by LogoFX for building marks by filling cells on square, triangle or woven grids.
 - [Samsung One UI 9.5 moves live notifications around the front camera](https://designcompass.org/en/2026/11/26/samsung-one-ui-9-5-now-bar-live-notifications-redesign/) - Development builds relocate real-time activity alerts to the camera cutout and switch to horizontal swipes.
