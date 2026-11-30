@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### November 2026
+- [Pets at Home builds a colourful family of sub-brands](https://www.creativebloq.com/news/how-pets-at-homes-vibrant-new-family-solves-the-biggest-challenge-of-designing-sub-brands) - How the UK pet retailer keeps each sub-brand distinct while still clearly part of one family.
+- [Gather turns photos into scattering particle animations](https://designcompass.org/en/2026/11/30/gather-dao-photo-particle-animation/) - A browser tool that rebuilds uploaded photos from dots and morphs them from one image to the next.
+- [Apple Music extends animated album art behind landscape lyrics](https://designcompass.org/en/2026/11/30/apple-music-landscape-lyrics-animated-artwork/) - In the iOS 27.3 beta, cover artwork motion now flows past its edges into the lyrics background.
 - [Diextingtion draws fluorescent dinosaurs on compostable packaging](https://designcompass.org/en/2026/11/27/de-extinction-dinosaur-packaging/) - A packaging identity that pairs glowing prehistoric illustrations with planet-friendly, compostable materials.
 - [Google Labs introduces Stitch Loop](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/) - Stitch gains a long-running agent that watches shipped products and proposes fixes as pull requests.
 - [Fresh Fonts relaunches as a type foundry](https://freshfonts.io/typefaces) - The type discovery newsletter turns foundry, debuting four families including FRSH Monza Sans and FRSH Taper Grotesk.
