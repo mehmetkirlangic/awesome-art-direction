@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Sumotype releases Modulate, a monospaced variable font](https://designcompass.org/en/2026/12/03/sumotype-modulate-monospaced-variable-font/) - Nine weights share one fixed character width, so line length never shifts.
+- [Halation, a free tool for looping glass gradient visuals](https://designcompass.org/en/2026/12/03/halation-glass-gradient-loop-tool/) - Layers ribbed or wavy glass over moving color and exports stills or seamless loops.
+- [Android 17 adds a theme hue slider](https://designcompass.org/en/2026/12/02/android-17-theme-color-slider/) - Users can pick a system accent hue apart from the wallpaper and tune its intensity.
 - [Visa turns the "V" of its wordmark into a standalone symbol](https://designcompass.org/en/2026/12/01/visa-brand-identity-refresh-base-design/) - Visa's in-house team and Base Design refresh the global identity, letting the V work on its own.
 - [Patturn Studio designs ceramic vessels and molds from a drawn profile](https://designcompass.org/en/2026/12/01/patturn-studio-pottery-design-tool/) - A pottery tool that builds 3D forms and matching molds from a single side-line sketch.
 - [YouTube mobile moves home feed tabs into a translucent capsule bar](https://designcompass.org/en/2026/12/01/youtube-mobile-glass-feed-tabs/) - Home, Subscriptions and other feed tabs get a glassy pill-shaped look on some devices.
