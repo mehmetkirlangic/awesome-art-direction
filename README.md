@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [GOB earplugs get a three-oval identity by Walk a Thought](https://designcompass.org/en/2026/12/04/gob-earplugs-brand-identity-packaging/) - A logo of linked ovals carried across mycelium packaging and a metal carry case.
+- [Fuego Fonts releases FG Edge](https://designcompass.org/en/2026/12/04/fuego-fonts-fg-edge-geometric-typeface/) - Geometric typeface with quill-like cut stroke ends, nine weights plus italics.
+- [Google explains the gradient colors behind its Workspace icons](https://designcompass.org/en/2026/12/04/google-workspace-icon-gradient-design/) - A look at how overlapping shapes and blended colors define the redesigned app icons.
 - [Sumotype releases Modulate, a monospaced variable font](https://designcompass.org/en/2026/12/03/sumotype-modulate-monospaced-variable-font/) - Nine weights share one fixed character width, so line length never shifts.
 - [Halation, a free tool for looping glass gradient visuals](https://designcompass.org/en/2026/12/03/halation-glass-gradient-loop-tool/) - Layers ribbed or wavy glass over moving color and exports stills or seamless loops.
 - [Android 17 adds a theme hue slider](https://designcompass.org/en/2026/12/02/android-17-theme-color-slider/) - Users can pick a system accent hue apart from the wallpaper and tune its intensity.
