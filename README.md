@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Pantone names Aqua Splash its 2027 Color of the Year](https://designcompass.org/en/2026/12/03/pantone-color-of-the-year-aqua-splash/) - A bright turquoise, PANTONE 14-4812, arrives with official visuals and a six-colour palette.
+- [Spotify Wrapped 2026 borrows topographic contour lines](https://designcompass.org/en/2026/12/03/spotify-wrapped-audio-reactive-design/) - This year's recap turns map-like contours into graphics, with some scenes reacting to the music.
+- [Fontwerk releases Pangea Mono](https://designcompass.org/en/2026/12/03/fontwerk-pangea-mono-text-typeface/) - A monospaced family split into a narrower title cut and a wider, more open text and code cut.
 - [GOB earplugs get a three-oval identity by Walk a Thought](https://designcompass.org/en/2026/12/04/gob-earplugs-brand-identity-packaging/) - A logo of linked ovals carried across mycelium packaging and a metal carry case.
 - [Fuego Fonts releases FG Edge](https://designcompass.org/en/2026/12/04/fuego-fonts-fg-edge-geometric-typeface/) - Geometric typeface with quill-like cut stroke ends, nine weights plus italics.
 - [Google explains the gradient colors behind its Workspace icons](https://designcompass.org/en/2026/12/04/google-workspace-icon-gradient-design/) - A look at how overlapping shapes and blended colors define the redesigned app icons.
