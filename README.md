@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Air France-KLM renames its parent group with an aircraft-nose "A"](https://designcompass.org/en/2026/12/09/air-france-klm-aravel-group-rebrand/) - The holding gets a new name and monogram, while the Air France and KLM airline brands stay.
+- [Figma canvas opens beside ChatGPT conversations](https://designcompass.org/en/2026/12/08/figma-live-canvas-chatgpt/) - Teams can co-edit a Figma file next to the chat and point at elements they want changed.
+- [Dalton Maag releases Woolf](https://designcompass.org/en/2026/12/07/dalton-maag-woolf-display-typeface/) - A single-weight display face mixing Cooper Black style curves with split blackletter serifs.
 - [Pantone names Aqua Splash its 2027 Color of the Year](https://designcompass.org/en/2026/12/03/pantone-color-of-the-year-aqua-splash/) - A bright turquoise, PANTONE 14-4812, arrives with official visuals and a six-colour palette.
 - [Spotify Wrapped 2026 borrows topographic contour lines](https://designcompass.org/en/2026/12/03/spotify-wrapped-audio-reactive-design/) - This year's recap turns map-like contours into graphics, with some scenes reacting to the music.
 - [Fontwerk releases Pangea Mono](https://designcompass.org/en/2026/12/03/fontwerk-pangea-mono-text-typeface/) - A monospaced family split into a narrower title cut and a wider, more open text and code cut.
