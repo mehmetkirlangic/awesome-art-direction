@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Plus X rebrands Eyes around lens focus and refraction](https://designcompass.org/en/2026/12/10/plus-x-eyes-rebrand/) - The Seoul studio built a logo, custom typeface and reading app for the eyes media group.
+- [Midjourney V9 previews the image while you type](https://designcompass.org/en/2026/12/10/midjourney-v9-live-image-previews/) - A live preview updates as the prompt grows, so each added word can be judged visually.
+- [Daisuke Obana releases Kagero, a heat haze typeface](https://designcompass.org/en/2026/12/09/daisuke-obana-kagerou-heat-haze-typeface/) - Thin strokes ripple like summer air above asphalt; free to download until 25 December.
 - [Air France-KLM renames its parent group with an aircraft-nose "A"](https://designcompass.org/en/2026/12/09/air-france-klm-aravel-group-rebrand/) - The holding gets a new name and monogram, while the Air France and KLM airline brands stay.
 - [Figma canvas opens beside ChatGPT conversations](https://designcompass.org/en/2026/12/08/figma-live-canvas-chatgpt/) - Teams can co-edit a Figma file next to the chat and point at elements they want changed.
 - [Dalton Maag releases Woolf](https://designcompass.org/en/2026/12/07/dalton-maag-woolf-display-typeface/) - A single-weight display face mixing Cooper Black style curves with split blackletter serifs.
