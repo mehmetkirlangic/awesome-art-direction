@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Apple Health adds Health Age and long-term trends in iOS 27.3](https://designcompass.org/en/2026/12/08/apple-health-age-longevity-ios/) - The release candidate splits the app into today and trends tabs and compares an estimated age with your real one.
+- [Tango, a node-based prototyping tool for Mac](https://designcompass.org/en/2026/12/09/tango-node-based-interface-design/) - Cards, gestures and animations are wired together with lines and tested live on a connected iPhone.
 - [Plus X rebrands Eyes around lens focus and refraction](https://designcompass.org/en/2026/12/10/plus-x-eyes-rebrand/) - The Seoul studio built a logo, custom typeface and reading app for the eyes media group.
 - [Midjourney V9 previews the image while you type](https://designcompass.org/en/2026/12/10/midjourney-v9-live-image-previews/) - A live preview updates as the prompt grows, so each added word can be judged visually.
 - [Daisuke Obana releases Kagero, a heat haze typeface](https://designcompass.org/en/2026/12/09/daisuke-obana-kagerou-heat-haze-typeface/) - Thin strokes ripple like summer air above asphalt; free to download until 25 December.
