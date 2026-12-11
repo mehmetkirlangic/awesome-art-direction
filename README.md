@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Spotify shows how it built the Wrapped 2026 globe](https://designcompass.org/en/2026/12/07/spotify-wrapped-globe-design-process/) - The brand team pieced the Earth together from abstract contour shapes, with some scenes moving in sync with live audio.
 - [Mixfont releases Slop Sans, a typeface drawn from AI text glitches](https://designcompass.org/en/2026/12/11/mixfont-slop-sans-ai-typeface/) - A free variable font that recreates the wobbly lettering of AI-generated posters, released under the OFL.
 - [Amazon Web Services rebrands with Koto around colorful building blocks](https://designcompass.org/en/2026/12/11/aws-rebrand-koto-building-blocks/) - Small squares carrying dots and curves stack into diagonals, waves and striped bands of color.
 - [OpenPencil, an open-source editor that reads and writes Figma files](https://designcompass.org/en/2026/12/08/openpencil-figma-files-clipboard/) - Opens .fig files with components and auto layout intact, and copies layers back and forth with Figma.
