@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Yoon Design releases Yoon Thunder](https://designcompass.org/en/2026/12/08/yoon-thunder-hangul-display-typeface/) - A heavy Korean display face where sharp diagonals cut through square, tightly packed strokes.
 - [Teknosis animates color bands flowing over flower petals in Bloom](https://designcompass.org/en/2026/12/10/teknosis-bloom-flower-motion-design/) - Berlin studio's 3D motion piece where gradients ripple across a single blooming flower.
 - [Spotify shows how it built the Wrapped 2026 globe](https://designcompass.org/en/2026/12/07/spotify-wrapped-globe-design-process/) - The brand team pieced the Earth together from abstract contour shapes, with some scenes moving in sync with live audio.
 - [Mixfont releases Slop Sans, a typeface drawn from AI text glitches](https://designcompass.org/en/2026/12/11/mixfont-slop-sans-ai-typeface/) - A free variable font that recreates the wobbly lettering of AI-generated posters, released under the OFL.
