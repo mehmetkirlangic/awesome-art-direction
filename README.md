@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Mixfont releases Slop Sans, a typeface drawn from AI text glitches](https://designcompass.org/en/2026/12/11/mixfont-slop-sans-ai-typeface/) - A free variable font that recreates the wobbly lettering of AI-generated posters, released under the OFL.
 - [Amazon Web Services rebrands with Koto around colorful building blocks](https://designcompass.org/en/2026/12/11/aws-rebrand-koto-building-blocks/) - Small squares carrying dots and curves stack into diagonals, waves and striped bands of color.
 - [OpenPencil, an open-source editor that reads and writes Figma files](https://designcompass.org/en/2026/12/08/openpencil-figma-files-clipboard/) - Opens .fig files with components and auto layout intact, and copies layers back and forth with Figma.
 - [Apple Health adds Health Age and long-term trends in iOS 27.3](https://designcompass.org/en/2026/12/08/apple-health-age-longevity-ios/) - The release candidate splits the app into today and trends tabs and compares an estimated age with your real one.
