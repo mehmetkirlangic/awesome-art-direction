@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Apple names the 2026 App Store Awards winners](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/) - (Not Boring) Camera takes iPhone App of the Year, while the screen-sketching app Mockup wins on iPad.
 - [Insomnia Cookies rebrands with &Walsh around a photo of a bitten cookie](https://www.creativebloq.com/news/this-brand-really-takes-the-cookie-with-its-photorealistic-logo-design) - The late-night bakery drops its moon-like illustrated mark for a photorealistic cookie with one big bite missing.
 - [Google adds tap-to-select object editing in Nano Banana 3](https://designcompass.org/en/2026/12/09/google-nano-banana-3-object-editing/) - Point at an object in the Gemini app to move, resize or recolor it while the scene stays intact.
 - [Yoon Design releases Yoon Thunder](https://designcompass.org/en/2026/12/08/yoon-thunder-hangul-display-typeface/) - A heavy Korean display face where sharp diagonals cut through square, tightly packed strokes.
