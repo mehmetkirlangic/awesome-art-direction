@@ -95,6 +95,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 - [Laws of UX](https://lawsofux.com) - Psychology principles for designers.
 - [Refactoring UI](https://www.refactoringui.com) - Practical UI design tips.
 - [UX Collective](https://uxdesign.cc) - UX articles and weekly links.
+- [Kite (kite.new)](https://kite.new) - Design canvas where AI agents and the team edit the same file; agents draw editable layers through a hosted MCP server.
 
 ## Motion & Interaction
 - [Rive](https://rive.app) - Interactive animations for apps and web.
