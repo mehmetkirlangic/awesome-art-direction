@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Eastar Jet trades its red star for a sky-blue one](https://designcompass.org/en/2026/12/16/eastarjet-rebrand-blue-star/) - The Korean airline drops "JET" for a rounded lowercase wordmark, with a new livery and crew uniforms.
+- [YouTube gives Premium members seven alternate app icons](https://designcompass.org/en/2026/12/14/youtube-premium-custom-app-icons/) - The set includes the retro TV from early iPhones, the old stacked logo, and fabric and neon takes on the play button.
 - [ECB picks a rivers and birds design for the next euro banknotes](https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html) - Atelier Goppel-Toperngpong won the EU-wide contest with notes that pair birds with a river running from mountains to sea.
 - [Zach Reich experiments with generative Baroque vines](https://designcompass.org/en/2026/12/15/zach-reich-generative-baroque-vines/) - Ornamental vine patterns that grow and shrink, with sliders for line weight, density, symmetry and color.
 - [Runway adds Seedream 5.5 for multi-reference product scenes](https://designcompass.org/en/2026/12/07/runway-seedream-5-5-image-api/) - Feed up to 10 reference images and get back up to four drafts, transparent PNGs included.
