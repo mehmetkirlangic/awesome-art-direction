@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [ECB picks a rivers and birds design for the next euro banknotes](https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html) - Atelier Goppel-Toperngpong won the EU-wide contest with notes that pair birds with a river running from mountains to sea.
+- [Zach Reich experiments with generative Baroque vines](https://designcompass.org/en/2026/12/15/zach-reich-generative-baroque-vines/) - Ornamental vine patterns that grow and shrink, with sliders for line weight, density, symmetry and color.
 - [Runway adds Seedream 5.5 for multi-reference product scenes](https://designcompass.org/en/2026/12/07/runway-seedream-5-5-image-api/) - Feed up to 10 reference images and get back up to four drafts, transparent PNGs included.
 - [205TF releases Clarenville](https://205.tf/typefaces/collection/clarenville) - A 110-style serif by Matthieu Cortat whose morphing axis slides between Baskerville and Clarendon models.
 - [Holm Studio shares the making of its painted 3D web piece What the Rain Saw](https://designcompass.org/en/2026/12/07/holm-studio-what-the-rain-saw/) - A scroll-driven browser artwork that renders a frozen rainy city with Blender depth and oil-paint brush strokes.
