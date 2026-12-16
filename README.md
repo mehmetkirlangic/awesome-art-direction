@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Low Poly Helsinki maps live trams onto a pixelated 3D city](https://designcompass.org/en/2026/12/14/low-poly-helsinki-live-transit-map/) - A web map by developer wyozi that tracks real-time trams and buses, with adjustable season and time of day.
 - [Eastar Jet trades its red star for a sky-blue one](https://designcompass.org/en/2026/12/16/eastarjet-rebrand-blue-star/) - The Korean airline drops "JET" for a rounded lowercase wordmark, with a new livery and crew uniforms.
 - [YouTube gives Premium members seven alternate app icons](https://designcompass.org/en/2026/12/14/youtube-premium-custom-app-icons/) - The set includes the retro TV from early iPhones, the old stacked logo, and fabric and neon takes on the play button.
 - [ECB picks a rivers and birds design for the next euro banknotes](https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html) - Atelier Goppel-Toperngpong won the EU-wide contest with notes that pair birds with a river running from mountains to sea.
