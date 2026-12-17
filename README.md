@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Figma's agent now works inside Slack](https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack) - Tag @Figma in a thread to apply feedback to a file, build a prototype or sum up the discussion in FigJam.
 - [OpenAI Skydive circles where to click on your Mac screen](https://designcompass.org/en/2026/12/16/openai-skydive-mac-interface/) - ChatGPT for Mac can draw guidance over open apps or operate them by voice and text.
 - [Era Labs gets a five-dot logo shaped by fingertips](https://designcompass.org/en/2026/12/14/era-labs-five-dot-logo-cotton-design/) - Studio Cotton turns hand gestures into a flexible mark, so each partner product can have its own dot arrangement.
 - [Bold Monday releases The Weekends](https://www.boldmonday.com/typefaces/the-weekends/) - Pieter van Rosmalen revives and expands his 1998 monospaced slab, with rounded, roughened and pixel versions (paid).
