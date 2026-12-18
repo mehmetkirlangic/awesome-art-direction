@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Figma lets teams edit design system guidelines inside the editor](https://designcompass.org/en/2026/12/18/figma-design-system-guidelines/) - Guidelines open from the library panel and can be updated by hand, by Figma's agent or over MCP before publishing.
+- [TPTQ Arabic and XYZ Type release Aglet Arabic](https://typecache.com/news/7221/) - An Arabic companion that extends XYZ Type's Aglet family for bilingual layouts.
 - [Photoshop and Lightroom get an off switch for generative AI](https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud) - One checkbox in Preferences disables every generative feature, with Illustrator and InDesign due in January.
 - [Figma's agent now works inside Slack](https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack) - Tag @Figma in a thread to apply feedback to a file, build a prototype or sum up the discussion in FigJam.
 - [OpenAI Skydive circles where to click on your Mac screen](https://designcompass.org/en/2026/12/16/openai-skydive-mac-interface/) - ChatGPT for Mac can draw guidance over open apps or operate them by voice and text.
