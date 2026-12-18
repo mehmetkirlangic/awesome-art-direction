@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Dama shows AI packaging dielines with text you can edit in Illustrator](https://designcompass.org/en/2026/12/18/dama-editable-vector-packaging/) - A Korean designer's in-house AI tool outputs folded box mockups and flat dielines whose copy stays live and retypeable.
 - [Claude lets you build phone home screen widgets by describing them](https://designcompass.org/en/2026/12/18/claude-home-screen-widgets/) - A beta that turns a chat prompt into an iPhone or Android widget you can preview and restyle before adding.
 - [Korea's AI for All gives three free AI services one shared wordmark](https://designcompass.org/en/2026/12/15/ai-for-all-skt-kt-kakao-service-logos/) - SKT, KT and Kakao services keep their own colors under a blue-green mark drawn from traditional roof tiles.
 - [Figma lets teams edit design system guidelines inside the editor](https://designcompass.org/en/2026/12/18/figma-design-system-guidelines/) - Guidelines open from the library panel and can be updated by hand, by Figma's agent or over MCP before publishing.
