@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Claude lets you build phone home screen widgets by describing them](https://designcompass.org/en/2026/12/18/claude-home-screen-widgets/) - A beta that turns a chat prompt into an iPhone or Android widget you can preview and restyle before adding.
+- [Korea's AI for All gives three free AI services one shared wordmark](https://designcompass.org/en/2026/12/15/ai-for-all-skt-kt-kakao-service-logos/) - SKT, KT and Kakao services keep their own colors under a blue-green mark drawn from traditional roof tiles.
 - [Figma lets teams edit design system guidelines inside the editor](https://designcompass.org/en/2026/12/18/figma-design-system-guidelines/) - Guidelines open from the library panel and can be updated by hand, by Figma's agent or over MCP before publishing.
 - [TPTQ Arabic and XYZ Type release Aglet Arabic](https://typecache.com/news/7221/) - An Arabic companion that extends XYZ Type's Aglet family for bilingual layouts.
 - [Photoshop and Lightroom get an off switch for generative AI](https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud) - One checkbox in Preferences disables every generative feature, with Illustrator and InDesign due in January.
