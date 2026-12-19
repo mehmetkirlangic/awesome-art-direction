@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Figma gives its agent per-file memory, comment mentions and a model picker](https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059) - Nine agent updates add video prompts, queued requests, prototype editing and a choice of model and effort.
 - [Google starts rolling out the Cielo redesign of Android Auto](https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/) - Car screens get edge-to-edge Maps, a side-docked app bar, floating media cards and a light mode toggle.
 - [Creative Bloq asks why 2026 was a quiet year for rebrands](https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands) - A year-end look at the few big identity launches, from Instagram's wordmark to KFC and Apple Music.
 - [Pangram Pangram releases PP Stylo](https://pangrampangram.com/products/stylo) - A variable sans built from one even, ballpoint-like stroke that runs from hairline Thin to inflated Super, free to try.
