@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Creative Bloq asks why 2026 was a quiet year for rebrands](https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands) - A year-end look at the few big identity launches, from Instagram's wordmark to KFC and Apple Music.
 - [Pangram Pangram releases PP Stylo](https://pangrampangram.com/products/stylo) - A variable sans built from one even, ballpoint-like stroke that runs from hairline Thin to inflated Super, free to try.
 - [Dama shows AI packaging dielines with text you can edit in Illustrator](https://designcompass.org/en/2026/12/18/dama-editable-vector-packaging/) - A Korean designer's in-house AI tool outputs folded box mockups and flat dielines whose copy stays live and retypeable.
 - [Claude lets you build phone home screen widgets by describing them](https://designcompass.org/en/2026/12/18/claude-home-screen-widgets/) - A beta that turns a chat prompt into an iPhone or Android widget you can preview and restyle before adding.
