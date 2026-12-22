@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Tiny Type Co. releases Monumental Neon](https://tinytype.co/type/monumental-neon) - A display script drawn as stencil strokes that read like bent neon tubing, built for large signage-style use.
 - [KakaoTalk summons its Hearts AI agent with a two-finger swipe](https://designcompass.org/en/2026/12/22/kakaotalk-hearts/) - Kakao's new agent floats a Jordy character over chats and the friends tab, with a closed beta starting December 29.
 - [Atelier Scaffold reflows a 3D shelf and its props to fit a new grid](https://designcompass.org/en/2026/12/22/atelier-scaffold/) - A playful furniture simulation that splits twelve cubbies into five layouts and moves every object along with them.
 - [Good Rag evens out the ragged right edge of paragraphs](https://goodrag.design/) - A free, MIT-licensed typesetting tool by Jean Chen that tunes spacing and line breaks without touching the text.
