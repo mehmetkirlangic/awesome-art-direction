@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Good Rag evens out the ragged right edge of paragraphs](https://goodrag.design/) - A free, MIT-licensed typesetting tool by Jean Chen that tunes spacing and line breaks without touching the text.
+- [Duolingo opens Duomart, a green owl-run convenience store in Seoul](https://designcompass.org/en/2026/12/21/duolingo-duomart-seoul/) - A short-lived pop-up at Lotte World Mall that turns the app's mascot and palette into a physical shop.
 - [How the Dune logo went from mocked to admired](https://www.creativebloq.com/news/the-dune-logo-evolved-from-design-disaster-to-genius) - Creative Bloq revisits the trilogy's minimalist title treatment and the subtle nod hidden in the Dune Part Three version.
 - [Sharp Type releases Mr. Shrimp](https://www.sharptype.co/typefaces/mr-shrimp) - A deliberately odd display family spun from an internet joke, with an organic, creature-like personality.
 - [Figma gives its agent per-file memory, comment mentions and a model picker](https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059) - Nine agent updates add video prompts, queued requests, prototype editing and a choice of model and effort.
