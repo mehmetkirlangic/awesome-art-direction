@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [KakaoTalk summons its Hearts AI agent with a two-finger swipe](https://designcompass.org/en/2026/12/22/kakaotalk-hearts/) - Kakao's new agent floats a Jordy character over chats and the friends tab, with a closed beta starting December 29.
+- [Atelier Scaffold reflows a 3D shelf and its props to fit a new grid](https://designcompass.org/en/2026/12/22/atelier-scaffold/) - A playful furniture simulation that splits twelve cubbies into five layouts and moves every object along with them.
 - [Good Rag evens out the ragged right edge of paragraphs](https://goodrag.design/) - A free, MIT-licensed typesetting tool by Jean Chen that tunes spacing and line breaks without touching the text.
 - [Duolingo opens Duomart, a green owl-run convenience store in Seoul](https://designcompass.org/en/2026/12/21/duolingo-duomart-seoul/) - A short-lived pop-up at Lotte World Mall that turns the app's mascot and palette into a physical shop.
 - [How the Dune logo went from mocked to admired](https://www.creativebloq.com/news/the-dune-logo-evolved-from-design-disaster-to-genius) - Creative Bloq revisits the trilogy's minimalist title treatment and the subtle nod hidden in the Dune Part Three version.
