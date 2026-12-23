@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [X shrinks its iOS tab bar into a Liquid Glass home button on scroll](https://designcompass.org/en/2026/12/23/x-ios-liquid-glass-tab-bar/) - X's iPhone app now floats a translucent tab bar over the timeline that collapses to two buttons while you read.
 - [Tiny Type Co. releases Monumental Neon](https://tinytype.co/type/monumental-neon) - A display script drawn as stencil strokes that read like bent neon tubing, built for large signage-style use.
 - [KakaoTalk summons its Hearts AI agent with a two-finger swipe](https://designcompass.org/en/2026/12/22/kakaotalk-hearts/) - Kakao's new agent floats a Jordy character over chats and the friends tab, with a closed beta starting December 29.
 - [Atelier Scaffold reflows a 3D shelf and its props to fit a new grid](https://designcompass.org/en/2026/12/22/atelier-scaffold/) - A playful furniture simulation that splits twelve cubbies into five layouts and moves every object along with them.
