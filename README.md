@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Darkroom 7.8 adds Split and 2 Up views to compare edits with the original](https://designcompass.org/en/2026/12/23/darkroom-photo-editor-split-compare/) - The photo editor now shows the untouched and edited image together, updating live as you adjust light or color.
 - [X shrinks its iOS tab bar into a Liquid Glass home button on scroll](https://designcompass.org/en/2026/12/23/x-ios-liquid-glass-tab-bar/) - X's iPhone app now floats a translucent tab bar over the timeline that collapses to two buttons while you read.
 - [Tiny Type Co. releases Monumental Neon](https://tinytype.co/type/monumental-neon) - A display script drawn as stencil strokes that read like bent neon tubing, built for large signage-style use.
 - [KakaoTalk summons its Hearts AI agent with a two-finger swipe](https://designcompass.org/en/2026/12/22/kakaotalk-hearts/) - Kakao's new agent floats a Jordy character over chats and the friends tab, with a closed beta starting December 29.
