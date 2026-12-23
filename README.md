@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [alt/shift/ marks 10 years with a rebrand built on directional shapes](https://lbbonline.com/news/alt-shift-rebrand-10-years) - The Australian independent agency drops a dash from its name and adds a new logo, palette and type system.
 - [Darkroom 7.8 adds Split and 2 Up views to compare edits with the original](https://designcompass.org/en/2026/12/23/darkroom-photo-editor-split-compare/) - The photo editor now shows the untouched and edited image together, updating live as you adjust light or color.
 - [X shrinks its iOS tab bar into a Liquid Glass home button on scroll](https://designcompass.org/en/2026/12/23/x-ios-liquid-glass-tab-bar/) - X's iPhone app now floats a translucent tab bar over the timeline that collapses to two buttons while you read.
 - [Tiny Type Co. releases Monumental Neon](https://tinytype.co/type/monumental-neon) - A display script drawn as stencil strokes that read like bent neon tubing, built for large signage-style use.
