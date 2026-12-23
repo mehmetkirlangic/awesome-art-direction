@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Google demos Gemini Helium turning voice and humming into a live 3D disco](https://designcompass.org/en/2026/12/21/gemini-helium-3d-disco/) - Spoken requests and hummed melodies rewrite a music program on the fly, reshaping its projected 3D tunnel graphics.
 - [alt/shift/ marks 10 years with a rebrand built on directional shapes](https://lbbonline.com/news/alt-shift-rebrand-10-years) - The Australian independent agency drops a dash from its name and adds a new logo, palette and type system.
 - [Darkroom 7.8 adds Split and 2 Up views to compare edits with the original](https://designcompass.org/en/2026/12/23/darkroom-photo-editor-split-compare/) - The photo editor now shows the untouched and edited image together, updating live as you adjust light or color.
 - [X shrinks its iOS tab bar into a Liquid Glass home button on scroll](https://designcompass.org/en/2026/12/23/x-ios-liquid-glass-tab-bar/) - X's iPhone app now floats a translucent tab bar over the timeline that collapses to two buttons while you read.
