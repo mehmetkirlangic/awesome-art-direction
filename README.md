@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Meta's Muse Network lets AI agents plan with friends' agents](https://designcompass.org/en/2026/12/23/meta-muse-network-ai-agents/) - Personal Muse agents compare schedules in a visible chat thread, with sharing limits set separately for family and colleagues.
 - [Pentagram looks back at its 2026 work](https://www.pentagram.com/news/pentagram-2026-year-in-review) - A short year-end reel from the studio, with fuller case studies of some projects promised for the new year.
 - [Google Antigravity brings its AI agent dashboard to phones](https://designcompass.org/en/2026/12/24/google-antigravity-mobile/) - A native Android and iOS app sorts agent tasks by status and sends a push alert when a decision is needed.
 - [Blaze Type releases Stiff](https://blazetype.eu/typefaces/stiff) - A 140-style type system that spans sans, serif and stencil cuts across eleven weights with italics.
