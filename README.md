@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Your website needs a point of view, not a personality](https://webdesignerdepot.com/website-personality-versus-point-of-view/) - Louise North argues a clear stance shapes a distinctive site more than quirky copy or mascots.
 - [Google Messages regroups its settings into six categories](https://9to5google.com/2026/12/24/new-google-messages-features/) - Settings now sit in six labelled groups with short previews, alongside a reworked home screen and read receipts.
 - [Production Type releases Atelier Metal](https://productiontype.com/font/atelier-metal) - A revival of the type used by Paris printers César and Stoll in 1474, free to download until January 17.
 - [Webflow opens a private beta of Source, its agent-built site platform](https://webflow.com/blog/source-notes-now-in-beta) - Teams get prompt-to-site building, a headless CMS and connectors for running websites with AI agents.
