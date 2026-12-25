@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Webflow opens a private beta of Source, its agent-built site platform](https://webflow.com/blog/source-notes-now-in-beta) - Teams get prompt-to-site building, a headless CMS and connectors for running websites with AI agents.
 - [Bethesda keeps its retro neon logo and gives it an opening animation](https://www.creativebloq.com/news/bethesdas-drool-worthy-logo-animation-wins-the-heart-of-retro-gamers) - The 40th anniversary mark, drawn from its pre-2000 logo, stays and gets a motion intro for future games.
 - [Google slims down its wordmark with Google Sans Flex](https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign) - Same four colours, but thinner letters, tighter case proportions and a hand-tuned G and o's.
 - [Meta's Muse Network lets AI agents plan with friends' agents](https://designcompass.org/en/2026/12/23/meta-muse-network-ai-agents/) - Personal Muse agents compare schedules in a visible chat thread, with sharing limits set separately for family and colleagues.
