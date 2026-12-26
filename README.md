@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Figma Specs adds mentions, videos, code layers and PDF export](https://www.figma.com/release-notes/?title=figma-specs-updates) - Figma's spec editor now lets teams tag teammates, embed videos and live code layers, search with Cmd+F and export specs as PDFs.
 - [2026 was the year brands rebranded without touching their logos](https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design) - Creative Bloq looks at how Coca-Cola, Visa and others refreshed type, color and graphic systems while keeping their marks.
 - [Smashing Newsletter #590 rounds up enterprise and data-heavy UX](https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-590/) - A collection of guides on enterprise UX, confirm button placement, dashboard design and Figma UI kits.
 - [The Designers Foundry releases Mefisto](https://www.thedesignersfoundry.com/typeface/mefisto) - A variable display face rooted in Tuscan wood type, with 21 styles over three widths and a name taken from a Tex comic villain.
