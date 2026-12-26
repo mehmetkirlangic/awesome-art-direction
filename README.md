@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [The Designers Foundry releases Mefisto](https://www.thedesignersfoundry.com/typeface/mefisto) - A variable display face rooted in Tuscan wood type, with 21 styles over three widths and a name taken from a Tex comic villain.
 - [Seven creative tech trends for 2027 beyond AI](https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai) - Creative Bloq looks at rising AI costs, designing for machine audiences, invisible tech and IP concerns.
 - [Your website needs a point of view, not a personality](https://webdesignerdepot.com/website-personality-versus-point-of-view/) - Louise North argues a clear stance shapes a distinctive site more than quirky copy or mascots.
 - [Google Messages regroups its settings into six categories](https://9to5google.com/2026/12/24/new-google-messages-features/) - Settings now sit in six labelled groups with short previews, alongside a reworked home screen and read receipts.
