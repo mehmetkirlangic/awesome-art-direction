@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [2026 was the year brands rebranded without touching their logos](https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design) - Creative Bloq looks at how Coca-Cola, Visa and others refreshed type, color and graphic systems while keeping their marks.
+- [Smashing Newsletter #590 rounds up enterprise and data-heavy UX](https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-590/) - A collection of guides on enterprise UX, confirm button placement, dashboard design and Figma UI kits.
 - [The Designers Foundry releases Mefisto](https://www.thedesignersfoundry.com/typeface/mefisto) - A variable display face rooted in Tuscan wood type, with 21 styles over three widths and a name taken from a Tex comic villain.
 - [Seven creative tech trends for 2027 beyond AI](https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai) - Creative Bloq looks at rising AI costs, designing for machine audiences, invisible tech and IP concerns.
 - [Your website needs a point of view, not a personality](https://webdesignerdepot.com/website-personality-versus-point-of-view/) - Louise North argues a clear stance shapes a distinctive site more than quirky copy or mascots.
