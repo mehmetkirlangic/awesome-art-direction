@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Why stunt merch is turning into a branding tool](https://www.creativebloq.com/features/is-stunt-merch-the-ultimate-slept-on-branding-tool) - Creative Bloq uses the Cheesecake Factory and SpaceBoyCole collab to show how playful merch drops build buzz for brands.
 - [CAST releases Coup-de-théâtre](https://www.c-a-s-t.com/typefaces/coup-de-theatre/) - An extra-light Art Nouveau display face by Giulio Galli whose capitals sink below the baseline.
 - [Figma Specs adds mentions, videos, code layers and PDF export](https://www.figma.com/release-notes/?title=figma-specs-updates) - Figma's spec editor now lets teams tag teammates, embed videos and live code layers, search with Cmd+F and export specs as PDFs.
 - [2026 was the year brands rebranded without touching their logos](https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design) - Creative Bloq looks at how Coca-Cola, Visa and others refreshed type, color and graphic systems while keeping their marks.
