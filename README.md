@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Ideogram Canvas chains text, image, video and 3D models into reusable workflows](https://ideogram.ai/tools/canvas/) - A node-based board for building, batch-running and sharing AI creative pipelines; runs on Ideogram credits.
 - [Ad Age picks the best rebrands of 2026](https://adage.substack.com/p/the-best-rebrands-of-2026-drew-on) - Apple Music, KFC, Maker's Mark and others show how the strongest identities of the year built on what each brand already owned.
 - [Nielsen Norman Group picks its top 10 UX articles of 2026](https://www.nngroup.com/articles/top-articles-2026/) - The most-read NN/g pieces of the year, from the State of UX report to using UX knowledge to steer AI-generated design.
 - [Elyx launches out of beta with plain-text designs in your repo](https://elyx.design/updates/launch) - A desktop design tool for macOS, Windows and Linux that saves designs as readable text beside your code, with a free CLI any AI agent can use (free to start).
