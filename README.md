@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Xi Sans Gyeol carries the Xi apartment brand's curve into type](https://designcompass.org/en/2026/12/28/xi-sans-gyeol-sandoll/) - Sandoll and GS Construction bend the K like a bow and slice stroke ends at an angle; free download planned for January 2027.
 - [Ideogram Canvas chains text, image, video and 3D models into reusable workflows](https://ideogram.ai/tools/canvas/) - A node-based board for building, batch-running and sharing AI creative pipelines; runs on Ideogram credits.
 - [Ad Age picks the best rebrands of 2026](https://adage.substack.com/p/the-best-rebrands-of-2026-drew-on) - Apple Music, KFC, Maker's Mark and others show how the strongest identities of the year built on what each brand already owned.
 - [Nielsen Norman Group picks its top 10 UX articles of 2026](https://www.nngroup.com/articles/top-articles-2026/) - The most-read NN/g pieces of the year, from the State of UX report to using UX knowledge to steer AI-generated design.
