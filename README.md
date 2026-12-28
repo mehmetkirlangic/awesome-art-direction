@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Mario De Meyer bends FL Art Grotesk four ways in Cavalry](https://designcompass.org/en/2026/12/28/mario-de-meyer-cavalry-type-experiments/) - Motion type studies that stretch, serrate, step and fray each letter of a variable font, with the driving values shown live.
 - [Designmodo's web design trends for 2027](https://designmodo.com/web-design-trends/) - A long guide to building sites that both people and AI agents can read, from structured data to glassy depth.
 - [Tiare Payano gives home brand Omodo a system of stacked color blocks](https://designcompass.org/en/2026/12/28/omodo-layers-of-living-tiare-payano/) - Each product line gets its own color pair, resized and restacked across flags, bags and boxes like rearranged furniture.
 - [KakaoMap tracks Seoul city buses second by second on the map](https://designcompass.org/en/2026/12/28/kakaomap-seoul-live-bus-tracking/) - A trial running until January 4 shows each bus moving along its route with arrival bubbles and crowding levels.
