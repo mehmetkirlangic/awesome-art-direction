@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Tiare Payano gives home brand Omodo a system of stacked color blocks](https://designcompass.org/en/2026/12/28/omodo-layers-of-living-tiare-payano/) - Each product line gets its own color pair, resized and restacked across flags, bags and boxes like rearranged furniture.
 - [KakaoMap tracks Seoul city buses second by second on the map](https://designcompass.org/en/2026/12/28/kakaomap-seoul-live-bus-tracking/) - A trial running until January 4 shows each bus moving along its route with arrival bubbles and crowding levels.
 - [Xi Sans Gyeol carries the Xi apartment brand's curve into type](https://designcompass.org/en/2026/12/28/xi-sans-gyeol-sandoll/) - Sandoll and GS Construction bend the K like a bow and slice stroke ends at an angle; free download planned for January 2027.
 - [Ideogram Canvas chains text, image, video and 3D models into reusable workflows](https://ideogram.ai/tools/canvas/) - A node-based board for building, batch-running and sharing AI creative pipelines; runs on Ideogram credits.
