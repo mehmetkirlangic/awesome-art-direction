@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Claude Type adds Cyrillic to Kalice](https://claudetype.com/typefaces/kalice) - Margot Lévêque's serif family, known for its round serifs drawn from the French Turlot foundry, now supports Cyrillic.
 - [Lyssna asks 100 designers which UI/UX trends will shape 2027](https://www.lyssna.com/blog/ux-design-trends/) - Survey results rank AI agents, AI as a collaborator and designing in code above visual style trends.
 - [Raylight turns AI-made motion into editable layers](https://designcompass.org/en/2026/12/29/raylight-ai-motion-design-editable-layers/) - A motion tool that breaks prompt-generated product videos into layers, keyframes and speed curves you can adjust by hand.
 - [Arillatype and R/GA draw the HBO Harry Potter logo with lightning and branch strokes](https://designcompass.org/en/2026/12/29/harry-potter-hbo-logo-arillatype-rga/) - Custom lettering for the new series hides a lightning-bolt P and forked, twig-like terminals.
