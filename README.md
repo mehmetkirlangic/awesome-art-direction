@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [OpenAI Codex Cloud builds and previews iPhone apps from a prompt](https://designcompass.org/en/2026/12/29/openai-codex-cloud-iphone-app-preview/) - Describe an iPhone or iPad app and test it in a live side-by-side preview, with no Xcode install.
 - [Abhinav grows crayon-drawn flowers in interactive WebGL vases](https://designcompass.org/en/2026/12/29/abhinav-interactive-crayon-flowers/) - Scanned crayon sketches wrapped onto 3D petals that open at 12 fps, with five bouquets to switch between.
 - [Claude Type adds Cyrillic to Kalice](https://claudetype.com/typefaces/kalice) - Margot Lévêque's serif family, known for its round serifs drawn from the French Turlot foundry, now supports Cyrillic.
 - [Lyssna asks 100 designers which UI/UX trends will shape 2027](https://www.lyssna.com/blog/ux-design-trends/) - Survey results rank AI agents, AI as a collaborator and designing in code above visual style trends.
