@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Caixa answers the backlash to its new logo with a TV ad](https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design) - The Brazilian bank turns online mockery of its refreshed mark into a campaign about change.
 - [NN/g names five qualities designers need in the age of AI](https://www.nngroup.com/videos/5-qualities-designers-need-in-age-of-ai/) - A four-minute video groups them under SUITS, from user focus to staying tool-agnostic.
 - [P22 releases Likewise](https://p22.com/fonts/likewise/) - A semi-connected cursive script with a retro feel for packaging, menus and invitations.
 - [Claude signs in to websites for you after an approval card in chat](https://designcompass.org/en/2026/12/28/claude-saved-logins/) - A beta keeps saved logins per site and asks you to allow, type it yourself or decline each time.
