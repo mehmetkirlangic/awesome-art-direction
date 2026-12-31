@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Miro rolls out dark mode in beta](https://help.miro.com/hc/en-us/articles/41796198371730-Dark-mode-Beta) - The whiteboard's browser and desktop apps get a dark theme that leaves custom board colors untouched.
 - [Instagram adds AI summaries to posts and Reels that artists cannot opt out of](https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists) - Artists say the automatic descriptions misread their work and can link out to third-party sites.
 - [Caixa answers the backlash to its new logo with a TV ad](https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design) - The Brazilian bank turns online mockery of its refreshed mark into a campaign about change.
 - [NN/g names five qualities designers need in the age of AI](https://www.nngroup.com/videos/5-qualities-designers-need-in-age-of-ai/) - A four-minute video groups them under SUITS, from user focus to staying tool-agnostic.
