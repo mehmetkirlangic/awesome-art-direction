@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### January 2027
+- [Atipo Foundry releases Widera](https://www.atipofoundry.com/fonts/widera) - A wide geometric sans in 14 styles with extended Latin support, offered on a pay-what-you-want basis.
 - [Creative Bloq names the Pennsylvania Horticultural Society identity the best rebrand of 2026](https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass) - Why a flipbook, an animated logo and illustrations that grow like a garden made this identity stand out.
 - [Manual vs automated accessibility testing: where each one fell short](https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/) - A Smashing field report on the issues scanners miss and the ones human audits overlook.
 - [Superior Type releases Reptilian](https://superiortype.com/fonts/reptilian) - A new type family in 18 styles plus a variable version, themed around reptiles shedding their skin.
