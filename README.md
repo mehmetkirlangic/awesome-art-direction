@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### January 2027
+- [Superior Type releases Reptilian](https://superiortype.com/fonts/reptilian) - A new type family in 18 styles plus a variable version, themed around reptiles shedding their skin.
 - [Fast Company picks the 11 design stories that defined 2026](https://fastcompany.com/91659984/the-year-in-design-stories) - A year-end roundup spanning AI in design work, freelance pricing, smarter gadgets and city streets.
 - [Krea GPUs rents cloud machines with Blender ready for AI agents](https://www.krea.ai/gpus) - Pay-per-use GPUs that Claude, ChatGPT and other MCP agents can drive to build and render 3D scenes.
 
