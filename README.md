@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### January 2027
+- [Brand New's 2026 Year in Review: The Most Notable](https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_1_the_most_notable_2026.php) - Armin Vit opens his eight-part look back at 2026 with the identities that made the biggest impact (full text for subscribers).
 - [Designing AI recommendations users can own](https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/) - Five questions for showing the evidence, assumptions and controls behind AI suggestions in an interface.
 - [Atipo Foundry releases Widera](https://www.atipofoundry.com/fonts/widera) - A wide geometric sans in 14 styles with extended Latin support, offered on a pay-what-you-want basis.
 - [Creative Bloq names the Pennsylvania Horticultural Society identity the best rebrand of 2026](https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass) - Why a flipbook, an animated logo and illustrations that grow like a garden made this identity stand out.
